@@ -112,6 +112,16 @@ export class TaskService {
     }
   }
 
+  deleteTask(taskId: string, taskCurrentStatus: TaskStatus) {
+    const currentTaskList = this.getTasklistByStatus(taskCurrentStatus);
+
+    const newTaskList = currentTaskList.value.filter(
+      (task) => task.id !== taskId,
+    );
+
+    currentTaskList.next(newTaskList);
+  }
+
   private getTasklistByStatus(taskStatus: TaskStatus) {
     const taskListObj = {
       [TaskStatusEnum.TODO]: this.todoTasks$,
