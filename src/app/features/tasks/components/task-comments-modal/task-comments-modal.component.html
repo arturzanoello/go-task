@@ -42,7 +42,7 @@
           Adicionar
         </button>
       </div>
-      <div class="flex flex-col gap-5 overflow-scroll max-h-44 scrollbar-hiden">
+      <div class="flex flex-col gap-5 overflow-y-auto max-h-44 scrollbar-hidden">
         @for (comment of _task.comments; track comment.id; let last = $last) {
           <!--Comentário-->
           <div

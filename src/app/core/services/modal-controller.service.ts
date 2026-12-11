@@ -1,9 +1,10 @@
 import { inject, Injectable } from '@angular/core';
 import { Dialog } from '@angular/cdk/dialog';
-import { TaskFormModalComponent } from '../components/task-form-modal/task-form-modal.component';
-import { TaskCommentsModalComponent } from '../components/task-comments-modal/task-comments-modal.component';
+
 import { ITaskFormControls } from '../interfaces/task-form-controls.interface';
-import { ITask } from '../interfaces/task.interface';
+import { ITask } from '../../domain/tasks/interfaces/task.interface';
+import { TaskCommentsModalComponent } from '../../features/tasks/components/task-comments-modal/task-comments-modal.component';
+import { TaskFormModalComponent } from '../../features/tasks/components/task-form-modal/task-form-modal.component';
 
 @Injectable({
   providedIn: 'root',
